@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2{ color: #333}
+        a{
+    margin: 5px;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: #053f0d;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+}
+a:hover{background-color: #148022;}
+#js{display: none;}
+</style>
+</head>
+<body>
+    <main>
+        <p id="js"></p>
+    </main>
+    <h1>Aula de Funções em JS</h1>
+    <section>
+        <h2>Operadores Aritméticos</h2>
+        <p id="resultadoAritmetica">
+            Clique nos botões para ver o resutlado
+        </p>
+        <a href="#" id="somar" onclick="somar()">Somar</a>
+        <a href="#" id="subtrair" onclick="subtrair()">Subtrair</a>
+        <a href="#" id="multiplicar" onclick="multiplicar()">Multiplicar</a>
+        <a href="#" id="dividir" onclick="dividir()">Dividir</a>
+    </section>
+<section>
+<h2>Funções em JavaScript</h2>
+<p id="resultado">Clique aqui pra ver o resultado</p>
+<a href="#" id="funcaoTradicional" onclick="mostrarFuncaoTradicional()">Função Tradicional</a>
+<a href="#" id="funcaoAnonima" onclick="mostrarFuncaoAnonima()">Função Anonima</a>
+<a href="#" id="funcaoCallback" onclick="mostrarFuncaoCallback()">Função Callback</a>
+</section>
+    <script src="./funcoes.js"></script>
+</body>
+</html>

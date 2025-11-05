@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução ao DOM com JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        a, button {
+            margin: 5px;
+            padding: 10px;
+            border-radius: 5px;
+            text-decoration: none;
+            background-color: #ddd;
+            cursor: pointer;
+            color: #333;
+        }
+
+        .novoEstilo{
+            background-color: #f44336 !important;
+            color: white !important;
+        }
+
+        #aumentar {
+            background-color: #4CAF50;
+            color: white;
+        }
+        #diminuir {
+            background-color: #f44336;
+            color: white;
+        }
+        #resultado {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Introdução ao DOM com JavaScript</h1>
+
+    <section id="eventos">
+        <h2>1. Respondendo a Eventos</h2>
+        <a href="#" id="botao">Clique aqui</a>
+    </section>
+    
+    <section id="acesso-dom">
+        <h2>2. Acessando Elementos do DOM</h2>
+        <p id="paragrafo">Este é um parágrafo de exemplo.</p>
+        <a href="#" id="mudarTexto">Mudar Texto</a>
+    </section>
+
+    <section id="manipulacao-css">
+        <h2>3. Manipulando Estilos CSS</h2>
+        <p id="estiloExemplo">Este parágrafo mudará seu estilo.</p>
+        <a href="#" id="mudarEstilo">Mudar Estilo</a>
+        <a href="#" id="adicionarClasse">Adicionar Classe</a>
+        <a href="#" id="removerClasse">Remover Classe</a>
+    </section>
+
+    <section id="criar-elementos">
+        <h2>4. Criando e Inserindo Elementos no DOM</h2>
+        <a href="#" id="adicionarParagrafo">Adicionar Parágrafo</a>
+    </section>
+
+    <section id="remover-elementos">
+        <h2>5. Removendo Elementos do DOM</h2>
+        <p id="paragrafoRemover">Este parágrafo será removido.</p>
+        <a href="#" id="removerParagrafo">Remover Parágrafo</a>
+    </section>
+
+    <section id="contador">
+        <h2>6. Projeto Final: Contador Simples</h2>
+        <h3 id="contadorValor">0</h3>
+        <button id="aumentar">Aumentar</button>
+        <button id="diminuir">Diminuir</button>
+    </section>
+
+    <script src="./dom.js"></script>
+</body>
+</html>

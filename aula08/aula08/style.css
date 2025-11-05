@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+}
+
+section{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    /*grid-template-columns: repeat(4, 1fr);*/
+    gap: 5px 10px;
+    /*
+    grid-row-gap: 5px;
+    grid-column-gap: 10px;
+    */
+}
+
+.item{
+    background-color: rgb(6, 93, 15);
+    color: #fff;
+    text-align: center;
+    align-content: center;
+    padding: 50px 20px;
+    /*margin: 20px; Não utilizar em grid*/
+    border: 2px solid #000;
+}
+
+.item1{
+    grid-row-start: 1;
+    grid-row-end: 3;
+
+    grid-column: 2/3;
+}

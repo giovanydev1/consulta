@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Eventos em JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+        }
+        main {
+            max-width: 600px;
+            margin: 20px;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        input[type="text"] {
+            padding: 10px;
+            margin-bottom: 20px;
+            width: 100%;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button, a {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            text-decoration: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover, a:hover {
+            background-color: #45a049;
+        }
+        #scrollMessage {
+            height: 100px;
+            border: 1px solid #000;
+            overflow-y: scroll;
+            padding: 10px;
+        }
+        footer {
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Exemplos de Eventos em JavaScript</h1>
+</header>
+
+<main>
+    <section>
+        <h2>Eventos de Clique</h2>
+        <button id="clickBtn">Clique em mim!</button>
+        <p id="clickMessage"></p>
+    </section>
+
+    <section>
+        <h2>Eventos de Teclado</h2>
+        <input type="text" id="inputText" placeholder="Digite algo...">
+        <p id="keyMessage"></p>
+    </section>
+
+    <section>
+        <h2>Eventos de Formulário</h2>
+        <form id="myForm">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <section>
+        <h2>Eventos de Rolagem</h2>
+        <div id="scrollMessage">
+            Role para baixo para ver o evento de rolagem funcionar.
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum convallis sapien eget lectus vehicula, a venenatis justo convallis. Curabitur aliquam eros id libero convallis, id convallis eros sodales. Maecenas volutpat ante at dolor auctor, et fermentum ligula scelerisque.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum convallis sapien eget lectus vehicula, a venenatis justo convallis. Curabitur aliquam eros id libero convallis, id convallis eros sodales. Maecenas volutpat ante at dolor auctor, et fermentum ligula scelerisque.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum convallis sapien eget lectus vehicula, a venenatis justo convallis. Curabitur aliquam eros id libero convallis, id convallis eros sodales. Maecenas volutpat ante at dolor auctor, et fermentum ligula scelerisque.</p>
+        </div>
+        <p id="scrollResult"></p>
+    </section>
+    <section>
+        <h2>Eventos de Mídia</h2>
+        <video id="videoPlayer" width="320" height="240" controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+        <p id="videoMessage"></p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2024 - Exemplos de Eventos</p>
+</footer>
+<script>
+// Evento de Click
+const clickBtn = document.getElementById('clickBtn');
+const clickMessage = document.getElementById('clickMessage');
+
+clickBtn.addEventListener('click', () => {
+    clickMessage.textContent = "Você clicou no botão!";
+});
+
+// Eventos de Teclado
+const inputText = document.getElementById('inputText');
+const keyMessage = document.getElementById('keyMessage');
+
+inputText.addEventListener('keydown', (evento) => {
+    keyMessage.textContent = `Você pressionou a tecla ${evento.key}`;
+});
+
+
+// Evento de formulário
+const form = document.getElementById('myForm');
+const formMessage = document.getElementById('formMessage');
+
+form.addEventListener('submit', (evento) => {
+    evento.preventDefault();
+    formMessage.textContent = "Formulário Enviado com Sucesso!";
+});
+
+// Evento de rolagem
+const scrollMessage = document.getElementById('scrollMessage');
+const scrollResult = document.getElementById('scrollResult');
+
+scrollMessage.addEventListener('scroll', () => {
+    scrollResult.textContent = "Você está rolando o conteúdo";
+})
+
+// Eventos de midia
+const videoPlayer = document.getElementById('videoPlayer');
+const videoMessage = document.getElementById('videoMessage');
+
+videoPlayer.addEventListener('play', () => {
+    videoMessage.textContent = "O vídeo começou a tocar";
+});
+
+videoPlayer.addEventListener('pause', () => {
+    videoMessage.textContent = "O vídeo foi pausado";
+});
+
+videoPlayer.addEventListener('ended', () => {
+    videoMessage.textContent = "O video acabou.";
+});
+</script>
+</body>
+</html>
